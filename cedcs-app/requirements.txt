@@ -6,3 +6,6 @@ uvicorn[standard]
 psycopg2-binary
 requests
 httpx
+PyYAML
+python-multipart
+matplotlib

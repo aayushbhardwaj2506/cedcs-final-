@@ -42,6 +42,13 @@ python scripts/run_all.py # UI at http://127.0.0.1:8001 (needs Docker for Postgr
 
 With no keys set, the system runs fully offline on its rule-based stages.
 
+Run the tests:
+
+```bash
+cd cedcs-app
+python -m pytest -q
+```
+
 **Full documentation:** architecture, agent roles, modes, the live map, dispatch, the hospital portal and analytics are in [`cedcs-app/README.md`](cedcs-app/README.md).
 
 ## Important
